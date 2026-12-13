@@ -1,31 +1,34 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
-import "./globals.css";
+import { Bricolage_Grotesque, Geist } from "next/font/google";
+import "./glasnije.css";
 
-const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-heading",
+  subsets: ["latin", "latin-ext"],
 });
-const instrument = Instrument_Serif({
-  variable: "--font-instrument-serif",
-  subsets: ["latin"],
-  weight: "400",
+
+const geist = Geist({
+  variable: "--font-text",
+  subsets: ["latin", "latin-ext"],
 });
 
 export const metadata: Metadata = {
-  title: "Glasnije — Full Service Brand Studio",
-  description: "Gradimo brendove koji se pamte.",
+  title: "Glasnije | Full service brand studio",
+  description:
+    "Brand strategija, vizuelni identitet, digitalni dizajn i produkcija sadržaja.",
+  openGraph: {
+    title: "Glasnije | Full service brand studio",
+    description:
+      "Brand strategija, vizuelni identitet, digitalni dizajn i produkcija sadržaja.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="sr"
-      className={`${geist.variable} ${geistMono.variable} ${instrument.variable}`}
-    >
+    <html lang="bs" className={`${bricolage.variable} ${geist.variable}`}>
       <body>{children}</body>
     </html>
   );

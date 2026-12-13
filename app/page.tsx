@@ -1,5 +1,5 @@
-import AvenSite from "./components/AvenSite";
+import GlasnijeSite from "./components/GlasnijeSite";
 
 export default function Home() {
-  return <AvenSite />;
+  return <GlasnijeSite />;
 }
