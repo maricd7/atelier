@@ -8,7 +8,7 @@ import styles from "../../page.module.css";
 const testimonials = [
   {
     quote:
-      "Rad sa Atelier Memo je naš vizuelni identitet pretvorio u nešto bezvremenski elegantno.",
+      "Rad sa Glasnije je naš vizuelni identitet pretvorio u nešto bezvremenski elegantno.",
     name: "Ana Jovanović",
     title: "Kreativni direktor, Vesper Studio",
   },
